@@ -18,7 +18,7 @@ jobs:
         with:
           lfs: true
 
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
 
       - uses: nix-community/cache-nix-action@v6
         with:
